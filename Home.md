@@ -1,0 +1,1 @@
+![pos](https://лантер.рф/uploads/images/material-data/00000750/upt1000-2.png)
