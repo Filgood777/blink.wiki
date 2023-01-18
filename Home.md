@@ -1,1 +1,1 @@
-![pos](https://лантер.рф/uploads/images/material-data/00000750/upt1000-2.png)
+![pos](https://mirpozitiva.ru/wp-content/uploads/2019/11/1472042660_10.jpg)
